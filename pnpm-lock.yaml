@@ -12,8 +12,8 @@ importers:
         specifier: ^11.0.22
         version: 11.0.22(astro@7.4.13(@types/node@25.6.0)(@vercel/blob@2.9.0)(@vercel/functions@3.11.3)(esbuild@0.28.2)(yaml@2.9.1))(rollup@4.62.0)(supports-color@7.2.0)
       '@stripe/stripe-js':
-        specifier: ^10.3.0
-        version: 10.3.0
+        specifier: ^10.4.0
+        version: 10.4.0
       '@supabase/supabase-js':
         specifier: ^2.119.2
         version: 2.119.2
@@ -33,8 +33,8 @@ importers:
         specifier: ^1.13.17
         version: 1.13.17
       resend:
-        specifier: ^6.39.0
-        version: 6.39.0
+        specifier: ^6.41.0
+        version: 6.41.0
       stripe:
         specifier: ^23.2.0
         version: 23.2.0(@types/node@25.6.0)
@@ -1191,8 +1191,8 @@ packages:
   '@stablelib/base64@1.0.1':
     resolution: {integrity: sha512-1bnPQqSxSuc3Ii6MhBysoWCg58j97aUjuCSZrGSmDxNqtytIi0k8utUenAwTZN4V5mXXYGsVUI9zeBqy+jBOSQ==}
 
-  '@stripe/stripe-js@10.3.0':
-    resolution: {integrity: sha512-/C+qwO7bkDIYbIHypxppg8qGnWXdqQEOM855lJ8wTkd2VPoRAYLTGDOFTpJ8B7kso3o9cjMy2r1KPw8WQregNA==}
+  '@stripe/stripe-js@10.4.0':
+    resolution: {integrity: sha512-ZGwmBIbKD9V8AA79nux7YxIrY+H3x3cOR60VYHTeBykJ5ZnNqFxhD+eNOg3t5Qz5QyB4Pfy6JnGaCmysYCD9IQ==}
     engines: {node: '>=12.16'}
 
   '@supabase/auth-js@2.119.2':
@@ -2530,8 +2530,8 @@ packages:
   regex@6.1.0:
     resolution: {integrity: sha512-6VwtthbV4o/7+OaAF9I5L5V3llLEsoPyq9P1JVXkedTP33c7MfCG0/5NOPcSJn0TzXcG9YUrR0gQSWioew3LDg==}
 
-  resend@6.39.0:
-    resolution: {integrity: sha512-szNf/OR2I5rreOt5dQr7+aZLGFhkNJ0pSjzQIkU1oIrfh7kMZFDJQ3/Cc9s1yVeapafYFg0/aNyj41lsbHPeUw==}
+  resend@6.41.0:
+    resolution: {integrity: sha512-9IjKh49JeICVsb3gd2YstwtBsfLHmWgmNh0uIRPJdT+qyGwyfbF/TiR8ce1w4ucPwh3iEeAUD29zjGr5tdJ0TQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -3861,7 +3861,7 @@ snapshots:
 
   '@stablelib/base64@1.0.1': {}
 
-  '@stripe/stripe-js@10.3.0': {}
+  '@stripe/stripe-js@10.4.0': {}
 
   '@supabase/auth-js@2.119.2':
     dependencies:
@@ -5192,7 +5192,7 @@ snapshots:
     dependencies:
       regex-utilities: 2.3.0
 
-  resend@6.39.0:
+  resend@6.41.0:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
