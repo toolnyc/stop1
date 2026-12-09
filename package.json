@@ -17,18 +17,18 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@astrojs/vercel": "^11.0.22",
-    "@stripe/stripe-js": "^10.4.0",
-    "@supabase/supabase-js": "^2.119.2",
+    "@astrojs/vercel": "^12.0.0",
+    "@stripe/stripe-js": "^10.5.0",
+    "@supabase/supabase-js": "^2.120.0",
     "@vercel/blob": "^2.9.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "bcryptjs": "^3.0.3",
     "gsap": "^3.15.1",
-    "libphonenumber-js": "^1.13.17",
-    "resend": "^6.41.0",
+    "libphonenumber-js": "^1.13.18",
+    "resend": "^6.42.0",
     "stripe": "^23.2.0",
     "tslib": "^2.9.1",
-    "twilio": "^6.3.1"
+    "twilio": "^6.4.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
